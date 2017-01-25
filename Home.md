@@ -1,1 +1,1 @@
-Welcome to the cg wiki!
+- [[Важное для написания]]
