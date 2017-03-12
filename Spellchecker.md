@@ -8,7 +8,7 @@
 Для тех, кому лень читать весь README, вот примерно то, что надо сделать:<br>
 ```
 pip install jupyter_contrib_nbextensions
-contrib nbextension install --user
+jupyter contrib nbextension install --user
 jupyter nbextension enable spellchecker/main
 ```
 Также рекомендую `jupyter nbextensions_configurator enable --user`. После этого у вас на странице юпитера с папками появится вкладка, в которой можно просматривать установленные расширения, включать и выключать их.
