@@ -3,7 +3,9 @@
 Итак, для его настройки понадобится всего несколько шагов (но не все из них будут простые):
 
 <ol>
-<li>Установить [расширения](https://github.com/ipython-contrib/jupyter_contrib_nbextensions) для jupyter.
+<li>
+
+Установить [расширения](https://github.com/ipython-contrib/jupyter_contrib_nbextensions) для jupyter.
 
 Для тех, кому лень читать весь README, вот примерно то, что надо сделать:<br>
 ```
